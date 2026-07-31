@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis 15 Años</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="welcome-screen" class="welcome-screen">
+    <div class="welcome-content">
+        <i class="fa-solid fa-crown gold-icon"></i>
+
+        <h2 class="subtitle">
+            Estás invitado a los 15 años de
+        </h2>
+
+        <h1 id="welcome-name" class="script-title">
+            Juneydelin
+        </h1>
+
+        <button id="btn-open" class="btn-primary">
+            <i class="fa-solid fa-envelope-open"></i>
+            Abrir Invitación
+        </button>
+    </div>
+</div>
+
+
+
+<audio id="bg-music" loop>
+    <source id="music-source" src="audio.mp3" type="audio/mp3">
+</audio>
+<div class="floating-controls">
+
+    <button id="btn-music" class="control-btn">
+        <i class="fa-solid fa-music"></i>
+    </button>
+
+    <button id="btn-admin-toggle" class="control-btn">
+        <i class="fa-solid fa-gear"></i>
+    </button>
+
+</div>
+
+<div id="particles-container"></div>
+
+<main id="main-content" class="hidden">
+
+<header class="hero">
+
+<div class="hero-content">
+
+<p class="hero-subtitle">
+Mis 15 Años
+</p>
+
+<h1 id="hero-name" class="script-title">
+Juneydelin
+</h1>
+
+<div class="divider">
+<i class="fa-solid fa-gem"></i>
+</div>
+
+<div class="countdown">
+
+<div class="time-box">
+<span id="days">00</span>
+<p>Días</p>
+</div>
+
+<div class="time-box">
+<span id="hours">00</span>
+<p>Horas</p>
+</div>
+
+<div class="time-box">
+<span id="minutes">00</span>
+<p>Min</p>
+</div>
+
+<div class="time-box">
+<span id="seconds">00</span>
+<p>Seg</p>
+</div>
+
+</div>
+
+</div>
+
+</header>
+
+<section class="section photo-message">
+
+<div class="container grid-2">
+
+<div class="photo-frame">
+
+<img id="main-photo"
+     src="foto.png"
+     alt="Quinceañera"
+     class="foto-principal">
+
+</div>
+
+<div class="message-box">
+
+<h2>Un Mensaje Especial</h2>
+
+<div class="divider-left"></div>
+
+<p id="main-message">
+
+Hay momentos en la vida que son especiales por sí solos,
+pero compartirlos con las personas que más quieres los
+convierte en inolvidables.
+
+¡Acompáñame a celebrar mis 15 años!
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+<section class="section event-info bg-light">
+
+<div class="container">
+
+<h2 class="section-title">
+¿Dónde & Cuándo?
+</h2>
+
+<div class="info-cards">
+
+<div class="card">
+
+<i class="fa-solid fa-calendar-heart card-icon"></i>
+
+<h3>Fecha y Hora</h3>
+
+<p id="event-date-text">
+12 de septiembre, 2026
+</p>
+
+<p id="event-time-text">
+6:00 PM
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-location-dot card-icon"></i>
+
+<h3>Lugar</h3>
+
+<p id="event-location-text">
+Casa de Habitación
+</p>
+
+<a id="btn-map"
+href="https://maps.google.com"
+target="_blank"
+class="btn-secondary">
+
+<i class="fa-solid fa-map-location-dot"></i>
+
+Ver ubicación
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section itinerary">
+
+<div class="container">
+
+<h2 class="section-title">
+Programa
+</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<div class="time">6:00 PM</div>
+<div class="desc">Recepción de invitados</div>
+</div>
+
+<div class="timeline-item">
+<div class="time">7:00 PM</div>
+<div class="desc">Entrada de la Quinceañera</div>
+</div>
+
+<div class="timeline-item">
+<div class="time">8:00 PM</div>
+<div class="desc">Vals</div>
+</div>
+
+<div class="timeline-item">
+<div class="time">9:00 PM</div>
+<div class="desc">Cena</div>
+</div>
+
+<div class="timeline-item">
+<div class="time">10:30 PM</div>
+<div class="desc">Baile</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section dress-code bg-light">
+
+<div class="container text-center">
+
+<h2 class="section-title">
+Código de Vestimenta
+</h2>
+
+<i class="fa-solid fa-user-tie dress-icon"></i>
+
+<i class="fa-solid fa-person-dress dress-icon"></i>
+
+<p class="dress-text">
+Formal
+</p>
+
+<p class="dress-subtext">
+Reservado el color rosa para la quinceañera.
+</p>
+
+</div>
+
+</section>
+
+<section class="section gallery">
+
+<div class="container">
+
+<h2 class="section-title">
+Galería
+</h2>
+
+<div id="gallery-grid" class="gallery-grid">
+
+</div>
+
+</div>
+
+</section>
+<section class="section rsvp-section text-center">
+
+    <div class="container">
+
+        <h2>¿Nos acompañas?</h2>
+
+        <p>
+            Por favor confirma tu asistencia.
+        </p>
+
+        <div class="action-buttons">
+
+            <a id="btn-rsvp"
+               href="#"
+               target="_blank"
+               class="btn-primary">
+
+                <i class="fa-solid fa-check-double"></i>
+                Confirmar Asistencia
+
+            </a>
+
+            <button id="btn-share-wa" class="btn-whatsapp">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                Compartir Invitación
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>
+        Con amor,
+        <span id="footer-name">
+            Juneydelin
+        </span>
+        ❤️
+    </p>
+
+</footer>
+
+</main>
+
+<!-- Panel de administración -->
+
+<div id="admin-modal" class="modal hidden">
+
+    <div class="modal-content">
+
+        <span id="close-admin" class="close-btn">&times;</span>
+
+        <h2>
+            <i class="fa-solid fa-sliders"></i>
+            Panel de Administración
+        </h2>
+
+        <form id="admin-form">
+
+            <label>Nombre:</label>
+            <input type="text" id="input-name">
+
+            <label>Fecha:</label>
+            <input type="datetime-local" id="input-date">
+
+            <label>Lugar:</label>
+            <input type="text" id="input-location">
+
+            <label>Google Maps:</label>
+            <input type="url" id="input-map-url">
+
+            <label>Foto principal:</label>
+            <input type="url" id="input-main-photo">
+
+            <label>Música:</label>
+            <input type="url" id="input-music-url">
+
+            <label>Galería:</label>
+            <textarea id="input-gallery-urls"></textarea>
+
+            <label>Mensaje:</label>
+            <textarea id="input-message"></textarea>
+
+            <label>Color Principal:</label>
+            <input type="color" id="input-color-primary">
+
+            <label>Color Dorado:</label>
+            <input type="color" id="input-color-accent">
+
+            <label>WhatsApp:</label>
+            <input type="text" id="input-whatsapp">
+
+            <button class="btn-primary" type="submit">
+
+                Guardar Cambios
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
